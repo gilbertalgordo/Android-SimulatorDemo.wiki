@@ -10,5 +10,9 @@ https://gist.github.com/gilbertalgordo
 
 [![Microsoft Defender For Devops](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/defender-for-devops.yml/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/defender-for-devops.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/codeql.yml)
+
+
+
 
 
