@@ -5,3 +5,6 @@ https://gist.github.com/gilbertalgordo
 [![pages-build-deployment](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/pages/pages-build-deployment/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/pages/pages-build-deployment)
 
 [![PSScriptAnalyzer](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/powershell.yml/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/powershell.yml)
+
+[![OSSAR](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/ossar.yml/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/ossar.yml)
+
