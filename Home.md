@@ -12,6 +12,7 @@ https://gist.github.com/gilbertalgordo
 
 [![CodeQL](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/codeql.yml/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/codeql.yml)
 
+[![CodeQL](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/gilbertalgordo/Android-SimulatorDemo/actions/workflows/github-code-scanning/codeql)
 
 
 
